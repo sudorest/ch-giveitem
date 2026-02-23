@@ -2,8 +2,8 @@ fx_version "cerulean"
 lua54 "yes"
 game "gta5"
 
-author "Thomas"
-description "Admin give-item NUI menu using React + Mantine"
+author "Chloe Scripts"
+description "Chloe Scripts Give Item Menu"
 version "1.0.0"
 
 files {

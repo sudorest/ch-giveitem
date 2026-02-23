@@ -129,7 +129,7 @@ export function AdminMenu() {
             <Stack gap="md">
                 <Group justify="space-between" align="center">
                     <Title order={4} c="white">
-                        Admin — Give Item
+                        Chloe Scripts — Give Item
                     </Title>
                     <Button
                         variant="subtle"
